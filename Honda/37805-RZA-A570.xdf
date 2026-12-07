@@ -1,0 +1,1413 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XDFFORMAT version="1.60">
+  <XDFHEADER>
+    <flags>0x1</flags>
+    <deftitle>Honda 37805-RZA-A570</deftitle>
+    <description>Calibration definition for the stock 37805-RZA-A570-M1.bin application.</description>
+    <BASEOFFSET offset="0" subtract="0" />
+    <DEFAULTS datasizeinbits="8" sigdigits="4" outputtype="1" signed="0" lsbfirst="0" float="0" />
+    <REGION type="0xFFFFFFFF" startaddress="0x0" size="0xf8000" regionflags="0x0" name="Application binary" />
+    <CATEGORY index="0x0" name="Fuel and air charge" />
+    <CATEGORY index="0x1" name="Mixture control" />
+    <CATEGORY index="0x2" name="Ignition" />
+    <CATEGORY index="0x3" name="Ignition dwell" />
+    <CATEGORY index="0x4" name="Injectors" />
+  </XDFHEADER>
+  <XDFTABLE uniqueid="0x1" flags="0x0">
+    <title>Volumetric efficiency, VTEC default</title>
+    <description>Sets the cylinder charge used by the pressure-based model while the default VTEC fuel calibration is selected.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb6c" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x780e" mmedcolcount="20" mmedrowcount="1" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.00000</min>
+      <max>199.21875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.78125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x2" flags="0x0">
+    <title>Volumetric efficiency, VTEC alternate</title>
+    <description>Sets the cylinder charge used by the pressure-based model when the VTEC request selects the alternate fuel calibration.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb94" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x77fa" mmedcolcount="20" mmedrowcount="1" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.00000</min>
+      <max>199.21875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.78125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x3" flags="0x0">
+    <title>Barometric air-charge ceiling</title>
+    <description>Sets the RPM-dependent efficiency used to calculate the barometric ceiling for selected air charge.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x77c4" mmedcolcount="7" />
+      <units>RPM</units>
+      <indexcount>7</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x77a8" mmedcolcount="7" mmedrowcount="1" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.00000</min>
+      <max>199.21875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.78125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x4" flags="0x0">
+    <title>Air charge to fuel load</title>
+    <description>Converts selected cylinder charge into the base fuel-load coordinate before auxiliary correction.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x9454" mmedcolcount="8" />
+      <units>Charge counts</units>
+      <indexcount>8</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x9464" mmedcolcount="8" mmedrowcount="1" />
+      <units>Fuel-load counts</units>
+      <decimalpl>0</decimalpl>
+      <min>0</min>
+      <max>65535</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x5" flags="0x0">
+    <title>Secondary fuel quantity</title>
+    <description>Sets the second fuel quantity from engine speed and pressure before fuel corrections and blending. The startup route can use barometric pressure.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x9474" mmedcolcount="5" />
+      <units>RPM</units>
+      <indexcount>5</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x947e" mmedcolcount="5" />
+      <units>kPa absolute</units>
+      <indexcount>5</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x9488" mmedcolcount="5" mmedrowcount="5" />
+      <units>Fuel counts</units>
+      <decimalpl>0</decimalpl>
+      <min>0</min>
+      <max>65535</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x6" flags="0x0">
+    <title>Intake temperature weighting for fuel</title>
+    <description>Blends coolant and intake air temperatures for the first fuel calculation. A higher percentage gives intake air more weight.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x94ba" mmedcolcount="6" />
+      <units>RPM</units>
+      <indexcount>6</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x94c6" mmedcolcount="6" />
+      <units>kPa absolute</units>
+      <indexcount>6</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x972e" mmedcolcount="6" mmedrowcount="6" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.00000000000000</min>
+      <max>99.99847412109375</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.00152587890625">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x7" flags="0x0">
+    <title>Warm-up fuel correction, lower pressure</title>
+    <description>Sets the coolant-dependent fuel multiplier at the low-pressure end of the blend.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x9838" mmedcolcount="8" />
+      <units>°C</units>
+      <indexcount>8</indexcount>
+      <decimalpl>1</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x9806" mmedcolcount="8" mmedrowcount="1" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.0000000000000</min>
+      <max>199.9969482421875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.0030517578125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x8" flags="0x0">
+    <title>Warm-up fuel correction, higher pressure</title>
+    <description>Sets the coolant-dependent fuel multiplier at the high-pressure end of the blend.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x9848" mmedcolcount="8" />
+      <units>°C</units>
+      <indexcount>8</indexcount>
+      <decimalpl>1</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x9816" mmedcolcount="8" mmedrowcount="1" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.0000000000000</min>
+      <max>199.9969482421875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.0030517578125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x9" flags="0x0">
+    <title>Secondary fuel correction by intake temperature</title>
+    <description>Multiplies the second fuel contribution by the selected intake temperature factor.</description>
+    <CATEGORYMEM index="0" category="1" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x97f4" mmedcolcount="9" />
+      <units>°C</units>
+      <indexcount>9</indexcount>
+      <decimalpl>1</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x97c4" mmedcolcount="9" mmedrowcount="1" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.0000000000000</min>
+      <max>199.9969482421875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.0030517578125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0xa" flags="0x0">
+    <title>Primary fuel-ratio gain, VTEC default</title>
+    <description>Sets the starting enrichment gain for the selected VTEC fuel calibration. Other mixture corrections can raise or replace the selected gain.</description>
+    <CATEGORYMEM index="0" category="2" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb6c" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x9c08" mmedcolcount="20" mmedrowcount="10" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.00000</min>
+      <max>199.21875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.78125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0xb" flags="0x0">
+    <title>Spark-weighted fuel-ratio gain, VTEC default, endpoint 1</title>
+    <description>Sets one endpoint of the mixture gain blended by spark angle. The blended gain can raise the selected fuel ratio.</description>
+    <CATEGORYMEM index="0" category="2" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb6c" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x99b0" mmedcolcount="20" mmedrowcount="10" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.00000</min>
+      <max>199.21875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.78125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0xc" flags="0x0">
+    <title>Spark-weighted fuel-ratio gain, VTEC default, endpoint 2</title>
+    <description>Sets the other endpoint of the mixture gain blended by spark angle. The blended gain can raise the selected fuel ratio.</description>
+    <CATEGORYMEM index="0" category="2" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb6c" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x9b40" mmedcolcount="20" mmedrowcount="10" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.00000</min>
+      <max>199.21875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.78125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0xd" flags="0x0">
+    <title>Primary fuel-ratio gain, VTEC alternate</title>
+    <description>Sets the starting enrichment gain for the selected VTEC fuel calibration. Other mixture corrections can raise or replace the selected gain.</description>
+    <CATEGORYMEM index="0" category="2" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb94" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x9cd0" mmedcolcount="20" mmedrowcount="10" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.00000</min>
+      <max>199.21875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.78125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0xe" flags="0x0">
+    <title>Spark-weighted fuel-ratio gain, VTEC alternate, endpoint 1</title>
+    <description>Sets one endpoint of the mixture gain blended by spark angle. The blended gain can raise the selected fuel ratio.</description>
+    <CATEGORYMEM index="0" category="2" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb94" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x98e8" mmedcolcount="20" mmedrowcount="10" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.00000</min>
+      <max>199.21875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.78125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0xf" flags="0x0">
+    <title>Spark-weighted fuel-ratio gain, VTEC alternate, endpoint 2</title>
+    <description>Sets the other endpoint of the mixture gain blended by spark angle. The blended gain can raise the selected fuel ratio.</description>
+    <CATEGORYMEM index="0" category="2" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb94" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x9a78" mmedcolcount="20" mmedrowcount="10" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.00000</min>
+      <max>199.21875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.78125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x10" flags="0x0">
+    <title>Base spark, VTEC default, VTC layer 1</title>
+    <description>Sets base advance at the selected RPM and pressure. Used in the default VTEC spark calibration. Also used when VTC phase blending is disabled. The ECU blends adjacent layers before applying timing corrections.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb6c" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xabcc" mmedcolcount="20" mmedrowcount="10" />
+      <units>°BTDC</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x11" flags="0x0">
+    <title>Base spark, VTEC default, VTC layer 2</title>
+    <description>Sets base advance at the selected RPM and pressure. Used in the default VTEC spark calibration. Used when VTC phase blending is enabled. The ECU blends adjacent layers before applying timing corrections.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb6c" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xad5c" mmedcolcount="20" mmedrowcount="10" />
+      <units>°BTDC</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x12" flags="0x0">
+    <title>Base spark, VTEC default, VTC layer 3</title>
+    <description>Sets base advance at the selected RPM and pressure. Used in the default VTEC spark calibration. Used when VTC phase blending is enabled. The ECU blends adjacent layers before applying timing corrections.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb6c" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xaeec" mmedcolcount="20" mmedrowcount="10" />
+      <units>°BTDC</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x13" flags="0x0">
+    <title>Base spark, VTEC default, VTC layer 4</title>
+    <description>Sets base advance at the selected RPM and pressure. Used in the default VTEC spark calibration. Used when VTC phase blending is enabled. The ECU blends adjacent layers before applying timing corrections.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb6c" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xb07c" mmedcolcount="20" mmedrowcount="10" />
+      <units>°BTDC</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x14" flags="0x0">
+    <title>Base spark, VTEC default, VTC layer 5</title>
+    <description>Sets base advance at the selected RPM and pressure. Used in the default VTEC spark calibration. Used when VTC phase blending is enabled. The ECU blends adjacent layers before applying timing corrections.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb6c" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xb20c" mmedcolcount="20" mmedrowcount="10" />
+      <units>°BTDC</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x15" flags="0x0">
+    <title>Spark cam-phase breakpoints, VTEC default</title>
+    <description>Sets the measured cam phase for each spark layer. Keep the five breakpoints in ascending order.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <units>Layer</units>
+      <indexcount>5</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <LABEL index="1" value="2" />
+      <LABEL index="2" value="3" />
+      <LABEL index="3" value="4" />
+      <LABEL index="4" value="5" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbd0" mmedcolcount="5" mmedrowcount="1" />
+      <units>Cam-phase counts</units>
+      <decimalpl>0</decimalpl>
+      <min>-32768</min>
+      <max>32767</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x16" flags="0x0">
+    <title>Base spark, VTEC alternate, VTC layer 1</title>
+    <description>Sets base advance at the selected RPM and pressure. Used once the VTEC request has qualified for the alternate spark calibration. Also used when VTC phase blending is disabled. The ECU blends adjacent layers before applying timing corrections.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb94" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xb39c" mmedcolcount="20" mmedrowcount="10" />
+      <units>°BTDC</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x17" flags="0x0">
+    <title>Base spark, VTEC alternate, VTC layer 2</title>
+    <description>Sets base advance at the selected RPM and pressure. Used once the VTEC request has qualified for the alternate spark calibration. Used when VTC phase blending is enabled. The ECU blends adjacent layers before applying timing corrections.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb94" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xb52c" mmedcolcount="20" mmedrowcount="10" />
+      <units>°BTDC</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x18" flags="0x0">
+    <title>Base spark, VTEC alternate, VTC layer 3</title>
+    <description>Sets base advance at the selected RPM and pressure. Used once the VTEC request has qualified for the alternate spark calibration. Used when VTC phase blending is enabled. The ECU blends adjacent layers before applying timing corrections.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb94" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xb6bc" mmedcolcount="20" mmedrowcount="10" />
+      <units>°BTDC</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x19" flags="0x0">
+    <title>Base spark, VTEC alternate, VTC layer 4</title>
+    <description>Sets base advance at the selected RPM and pressure. Used once the VTEC request has qualified for the alternate spark calibration. Used when VTC phase blending is enabled. The ECU blends adjacent layers before applying timing corrections.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb94" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xb84c" mmedcolcount="20" mmedrowcount="10" />
+      <units>°BTDC</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x1a" flags="0x0">
+    <title>Base spark, VTEC alternate, VTC layer 5</title>
+    <description>Sets base advance at the selected RPM and pressure. Used once the VTEC request has qualified for the alternate spark calibration. Used when VTC phase blending is enabled. The ECU blends adjacent layers before applying timing corrections.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbb94" mmedcolcount="20" />
+      <units>RPM</units>
+      <indexcount>20</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbbc" mmedcolcount="10" />
+      <units>kPa absolute</units>
+      <indexcount>10</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xb9dc" mmedcolcount="20" mmedrowcount="10" />
+      <units>°BTDC</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x1b" flags="0x0">
+    <title>Spark cam-phase breakpoints, VTEC alternate</title>
+    <description>Sets the measured cam phase for each spark layer. Keep the five breakpoints in ascending order.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <units>Layer</units>
+      <indexcount>5</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <LABEL index="1" value="2" />
+      <LABEL index="2" value="3" />
+      <LABEL index="3" value="4" />
+      <LABEL index="4" value="5" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbbda" mmedcolcount="5" mmedrowcount="1" />
+      <units>Cam-phase counts</units>
+      <decimalpl>0</decimalpl>
+      <min>-32768</min>
+      <max>32767</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x1c" flags="0x0">
+    <title>Additional spark, VTEC default</title>
+    <description>Supplies additional advance when the mixture-related enable is active. The controller applies a separate gain and floors the applied advance at zero.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x80ea" mmedcolcount="15" />
+      <units>RPM</units>
+      <indexcount>15</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x811c" mmedcolcount="8" />
+      <units>kPa absolute</units>
+      <indexcount>8</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0xbd6c" mmedcolcount="15" mmedrowcount="8" />
+      <units>°</units>
+      <decimalpl>1</decimalpl>
+      <min>0.0</min>
+      <max>51.0</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.2">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x1d" flags="0x0">
+    <title>Additional spark, VTEC alternate</title>
+    <description>Supplies additional advance when the mixture-related enable is active. The controller applies a separate gain and floors the applied advance at zero.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x80ea" mmedcolcount="15" />
+      <units>RPM</units>
+      <indexcount>15</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x811c" mmedcolcount="8" />
+      <units>kPa absolute</units>
+      <indexcount>8</indexcount>
+      <decimalpl>2</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0133">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0xbde4" mmedcolcount="15" mmedrowcount="8" />
+      <units>°</units>
+      <decimalpl>1</decimalpl>
+      <min>0.0</min>
+      <max>51.0</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.2">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x1e" flags="0x0">
+    <title>Coolant-dependent spark retard</title>
+    <description>Supplies a retard request from engine speed and coolant temperature. Pressure and the active limiter determine how much is applied.</description>
+    <CATEGORYMEM index="0" category="3" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbe70" mmedcolcount="4" />
+      <units>RPM</units>
+      <indexcount>4</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbe78" mmedcolcount="5" />
+      <units>°C</units>
+      <indexcount>5</indexcount>
+      <decimalpl>1</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xbe82" mmedcolcount="4" mmedrowcount="5" />
+      <units>°</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x1f" flags="0x0">
+    <title>Base coil dwell angle</title>
+    <description>Sets coil dwell angle by engine speed. The battery correction and the dwell limits apply afterward.</description>
+    <CATEGORYMEM index="0" category="4" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x74a4" mmedcolcount="12" />
+      <units>RPM</units>
+      <indexcount>12</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x74bc" mmedcolcount="12" mmedrowcount="1" />
+      <units>° crank</units>
+      <decimalpl>1</decimalpl>
+      <min>-3276.8</min>
+      <max>3276.7</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.1">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x20" flags="0x0">
+    <title>Coil dwell correction by battery voltage</title>
+    <description>Multiplies the base dwell angle at the selected supply voltage.</description>
+    <CATEGORYMEM index="0" category="4" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x74d4" mmedcolcount="7" />
+      <units>V</units>
+      <indexcount>7</indexcount>
+      <decimalpl>3</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0025">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x74e2" mmedcolcount="7" mmedrowcount="1" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.0000</min>
+      <max>398.4375</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*1.5625">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFCONSTANT uniqueid="0x21" flags="0x0">
+    <title>Minimum coil dwell angle</title>
+    <description>Sets the lower bound on corrected dwell angle.</description>
+    <CATEGORYMEM index="0" category="4" />
+    <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x2936" />
+    <units>° crank</units>
+    <decimalpl>1</decimalpl>
+    <rangelow>-3276.8</rangelow>
+    <rangehigh>3276.7</rangehigh>
+    <outputtype>1</outputtype>
+    <MATH equation="X*0.1">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x22" flags="0x0">
+    <title>Maximum coil dwell angle</title>
+    <description>Sets the upper bound on corrected dwell angle.</description>
+    <CATEGORYMEM index="0" category="4" />
+    <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x2938" />
+    <units>° crank</units>
+    <decimalpl>1</decimalpl>
+    <rangelow>-3276.8</rangelow>
+    <rangehigh>3276.7</rangehigh>
+    <outputtype>1</outputtype>
+    <MATH equation="X*0.1">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFTABLE uniqueid="0x23" flags="0x0">
+    <title>Injector opening compensation by battery voltage</title>
+    <description>Adds opening compensation after individual pulse scaling. A larger value increases the enabled injector pulse at that voltage.</description>
+    <CATEGORYMEM index="0" category="5" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0xa374" mmedcolcount="5" />
+      <units>V</units>
+      <indexcount>5</indexcount>
+      <decimalpl>3</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X*0.0025">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0xa37e" mmedcolcount="5" mmedrowcount="1" />
+      <units>Pulse-width counts</units>
+      <decimalpl>0</decimalpl>
+      <min>0</min>
+      <max>65535</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x24" flags="0x0">
+    <title>Injector pulse multiplier by channel</title>
+    <description>Scales the fuel-delivery portion of the pulse before opening compensation is added. The four columns follow the controller's injector channels.</description>
+    <CATEGORYMEM index="0" category="5" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <units>Channel</units>
+      <indexcount>4</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <LABEL index="1" value="2" />
+      <LABEL index="2" value="3" />
+      <LABEL index="3" value="4" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0xa368" mmedcolcount="4" mmedrowcount="1" />
+      <units>%</units>
+      <decimalpl>3</decimalpl>
+      <min>0.0000000000000</min>
+      <max>199.9969482421875</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.0030517578125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFCONSTANT uniqueid="0x25" flags="0x0">
+    <title>RPM above which the minimum injector pulse releases</title>
+    <description>When the floor is active, engine speed must exceed this threshold to release it.</description>
+    <CATEGORYMEM index="0" category="5" />
+    <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x37f8" />
+    <units>RPM</units>
+    <decimalpl>0</decimalpl>
+    <rangelow>-32768</rangelow>
+    <rangehigh>32767</rangehigh>
+    <outputtype>1</outputtype>
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x26" flags="0x0">
+    <title>RPM at which the minimum injector pulse resumes</title>
+    <description>After release, engine speed at or below this threshold restores the floor.</description>
+    <CATEGORYMEM index="0" category="5" />
+    <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x37fa" />
+    <units>RPM</units>
+    <decimalpl>0</decimalpl>
+    <rangelow>-32768</rangelow>
+    <rangehigh>32767</rangehigh>
+    <outputtype>1</outputtype>
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFCONSTANT uniqueid="0x27" flags="0x0">
+    <title>Minimum injector core pulse</title>
+    <description>Sets the enabled core-pulse floor while minimum pulse control is active.</description>
+    <CATEGORYMEM index="0" category="5" />
+    <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x0" mmedaddress="0x37fc" />
+    <units>Pulse-width counts</units>
+    <decimalpl>0</decimalpl>
+    <rangelow>0</rangelow>
+    <rangehigh>65535</rangehigh>
+    <outputtype>1</outputtype>
+    <MATH equation="X">
+      <VAR id="X" />
+    </MATH>
+  </XDFCONSTANT>
+  <XDFTABLE uniqueid="0x28" flags="0x0">
+    <title>Injection start phase, mode 1</title>
+    <description>Sets the scheduled start phase on the warm, qualified default route. The controller applies its phase correction and slew limit.</description>
+    <CATEGORYMEM index="0" category="5" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x9370" mmedcolcount="5" />
+      <units>RPM</units>
+      <indexcount>5</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x9384" mmedcolcount="5" mmedrowcount="1" />
+      <units>Phase counts</units>
+      <decimalpl>0</decimalpl>
+      <min>-32768</min>
+      <max>32767</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x29" flags="0x0">
+    <title>Injection start phase, mode 2</title>
+    <description>Sets the scheduled start phase on the warm alternate route. The controller applies its phase correction and slew limit.</description>
+    <CATEGORYMEM index="0" category="5" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x937a" mmedcolcount="5" />
+      <units>RPM</units>
+      <indexcount>5</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x938e" mmedcolcount="5" mmedrowcount="1" />
+      <units>Phase counts</units>
+      <decimalpl>0</decimalpl>
+      <min>-32768</min>
+      <max>32767</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+  <XDFTABLE uniqueid="0x2a" flags="0x0">
+    <title>Injection start correction by cam phase</title>
+    <description>Adds a correction to the scheduled start phase according to measured cam position.</description>
+    <CATEGORYMEM index="0" category="5" />
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x9398" mmedcolcount="5" />
+      <units>Cam-phase counts</units>
+      <indexcount>5</indexcount>
+      <decimalpl>0</decimalpl>
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <decimalpl>0</decimalpl>
+      <LABEL index="0" value="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedelementsizebits="16" mmedmajorstridebits="0" mmedminorstridebits="0" mmedtypeflags="0x1" mmedaddress="0x93a2" mmedcolcount="5" mmedrowcount="1" />
+      <units>Phase counts</units>
+      <decimalpl>0</decimalpl>
+      <min>-32768</min>
+      <max>32767</max>
+      <outputtype>1</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
+</XDFFORMAT>
