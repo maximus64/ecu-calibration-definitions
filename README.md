@@ -7,7 +7,7 @@ Calibration definitions and firmware tools for vehicle ECUs.
 
 ## Manufacturers
 
-- [Honda](Honda/README.md)
+- [Honda calibration definitions](Honda/README.md#available-definitions)
 
 ## Contributing
 

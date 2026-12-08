@@ -8,6 +8,7 @@ Calibration definitions and firmware tools for Honda ECUs. Supply your own match
 | --- | --- | --- | --- |
 | `37805-RRB-A140` | 2007-2009 Civic Si coupe and sedan, 2.0 L K20Z3, 6-speed manual. | [XDF](37805-RRB-A140.xdf) | `37805-RRB-A140-M1.rwd` |
 | `37805-RGW-A960` | 2008 Odyssey EX-L and Touring. | [XDF](37805-RGW-A960.xdf) | `37805-RGW-A960-M1.rwd` |
+| `37805-RL5-A120` | 2009–2010 Acura TSX 2.4 L, 6-speed manual | [XDF](37805-RL5-A120.xdf) | `37805-RL5-A120-M1.RWD` |
 | `37805-RZA-A570` | 2007–2009 CR-V 2WD, 2.4 L K24Z1, automatic | [XDF](37805-RZA-A570.xdf) | `37805-RZA-A570-M1.rwd` |
 
 Choose the definition that matches the calibration ID in your firmware image. For an RWD update, check the file's compatible calibration IDs using [the RWD inspection command](#inspect-an-rwd).
@@ -17,6 +18,7 @@ Choose the definition that matches the calibration ID in your firmware image. Fo
 ```text
 13d3dafd76a682a93830330a81302a403311c0c368bad9477b2f02f1f741bd7f  37805-RRB-A140-M1.rwd
 e6e2a558c75a8e0624e5378222b8c5f1110e82c0b35d554c0d46ba4bc5f1f317  37805-RGW-A960-M1.rwd
+04862662915e68eb6efc2274ac0923af5e96c8d71803ffbcdccb634821eebf5b  37805-RL5-A120-M1.RWD
 595ec9a9eaff3e149d486607ad659b2c26e7a3822b1f5ee558150c36f4c0b3ed  37805-RZA-A570-M1.rwd
 ```
 

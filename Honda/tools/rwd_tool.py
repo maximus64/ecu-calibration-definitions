@@ -415,7 +415,7 @@ def describe_key(key):
 
 def read_bytes(path):
     """Read a file, transparently decompressing a .gz."""
-    opener = gzip.open if path.suffix == ".gz" else open
+    opener = gzip.open if path.suffix.lower() == ".gz" else open
     with opener(path, "rb") as f:
         return f.read()
 
@@ -426,10 +426,10 @@ def write_bytes(path, data):
 
 
 def strip_suffixes(path):
-    """firmware.rwd.gz -> firmware"""
-    while path.suffix in (".gz", ".rwd"):
+    """Strip the gzip and RWD extensions, preserving any dots in the name."""
+    while path.suffix.lower() == ".gz":
         path = path.with_suffix("")
-    return path
+    return path.with_suffix("")
 
 
 def check_firmware_is_plaintext(rwd):
@@ -567,8 +567,8 @@ def extraction_payload(data):
 def cmd_extract(args):
     firmware, metadata = extraction_payload(read_bytes(args.rwd_file))
     stem = strip_suffixes(args.rwd_file)
-    bin_path = args.bin or stem.with_suffix(".bin")
-    meta_path = args.meta or stem.with_suffix(".meta.json")
+    bin_path = args.bin or stem.with_name(stem.name + ".bin")
+    meta_path = args.meta or stem.with_name(stem.name + ".meta.json")
 
     print("")
     write_bytes(bin_path, firmware)
